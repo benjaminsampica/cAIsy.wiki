@@ -1,0 +1,1 @@
+Built with Blazor Server and hosted for a nominal hosting fee and OpenAI fee (which I provide) at https://caisy.azurewebsites.net/.
